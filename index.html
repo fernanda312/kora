@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KORA — Malas e Calçado</title>
+<meta name="description" content="KORA — malas, bolsas e calçado com desenho limpo e peças para durar. Compre online e pague por M-Pesa.">
+<style>
+*{box-sizing:border-box;margin:0}body{overflow-x:hidden;font-family:Helvetica,Arial,sans-serif;background:#f7f5f0;color:#161513;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
+.topbar{background:#111;color:#fff;text-align:center;font-size:10px;letter-spacing:.22em;text-transform:uppercase;padding:12px 8px;white-space:nowrap;overflow:hidden}
+header{display:flex;align-items:center;gap:26px;padding:20px 22px;background:#fbfaf7;border-bottom:1px solid #e7e2d8;position:sticky;top:0;z-index:40}
+nav{display:flex;gap:24px;font-size:13px;letter-spacing:.28em;text-transform:uppercase}
+.logo{font-family:Georgia,'Times New Roman',serif;font-size:26px;letter-spacing:.42em;margin-left:auto}
+.icons{display:flex;gap:16px;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.badge{background:#111;color:#fff;border-radius:50%;padding:1px 6px;font-size:11px}
+.hero{position:relative}.hero img{width:100%;height:78svh;object-fit:cover;display:block}
+.hero .cap{position:absolute;left:0;right:0;bottom:44px;text-align:center;color:#fff}
+.hero h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(42px,11vw,84px);line-height:1.04;letter-spacing:.04em}
+.link{display:inline-block;margin-top:22px;font-size:13px;letter-spacing:.34em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:7px;color:#fff}
+.banner{position:relative}.banner img{width:100%;height:72svh;object-fit:cover;display:block}
+.banner .cap{position:absolute;left:0;right:0;bottom:36px;text-align:center}
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;background:#fff}
+.cat{position:relative;background:#f3f1ec;border:0;padding:0;text-align:center}
+.cat img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}
+.cat span{position:absolute;left:0;right:0;bottom:20px;font-family:Georgia,serif;font-size:clamp(24px,6vw,40px);color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.35)}
+.cat small{display:block;font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin-top:6px}
+.shop{padding:64px 20px 20px;text-align:center}
+.shop h2,.news h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(32px,8vw,54px)}
+.shop p{color:#6d675d;margin:12px auto 30px;max-width:520px;line-height:1.6}
+.filters{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.filters button{border:1px solid #161513;border-radius:999px;padding:9px 18px;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.filters button.on{background:#161513;color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:1100px;margin:auto;text-align:left}
+.prod{background:#fff}.prod img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}
+.prod .in{padding:16px}.prod h3{font-family:Georgia,serif;font-weight:400;font-size:22px}
+.prod .pr{margin:8px 0 14px;letter-spacing:.08em}.prod .buy{width:100%;background:#161513;color:#fff;padding:13px;font-size:12px;letter-spacing:.26em;text-transform:uppercase}
+.cards{display:flex;gap:18px;overflow-x:auto;padding:64px 20px;scroll-snap-type:x mandatory}
+.card{min-width:78%;scroll-snap-align:start}.card img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}
+.card h3{font-family:Georgia,serif;font-weight:400;font-size:34px;margin:20px 0 10px}
+.card p{color:#6d675d;line-height:1.65;max-width:420px}
+.news{padding:70px 22px 84px;text-align:center;border-top:1px solid #e7e2d8}
+.news p{color:#6d675d;margin:16px auto 34px;max-width:520px;line-height:1.65}
+.news form{display:flex;max-width:640px;margin:auto;border-bottom:1px solid #161513}
+.news input{flex:1;border:0;background:none;padding:14px 2px;font:inherit;min-width:0}
+.news button{font-size:12px;letter-spacing:.3em;text-transform:uppercase}
+footer{background:#111;color:#f4f1ea;padding:64px 24px 34px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:38px;max-width:1100px;margin:auto}
+footer h4{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:#a79f92;margin-bottom:18px;font-weight:400}
+footer li{list-style:none;margin:12px 0;font-size:15px}
+footer ul{padding:0}.biglogo{font-family:Georgia,serif;font-size:clamp(44px,13vw,120px);letter-spacing:.14em;text-align:center;margin:70px 0 14px}
+.copy{text-align:center;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#a79f92}
+.modal{position:fixed;inset:0;background:rgba(10,10,10,.55);display:none;z-index:80;align-items:flex-end;justify-content:center}
+.modal.open{display:flex}.sheet{background:#fbfaf7;width:100%;max-height:92svh;overflow:auto;padding:26px 22px 34px}
+.sheet img{width:100%;max-height:46svh;object-fit:cover}
+.sheet h3{font-family:Georgia,serif;font-weight:400;font-size:32px;margin:18px 0 8px}
+.sheet label{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin:16px 0 6px}
+.sheet input,.sheet select,.sheet textarea{width:100%;padding:13px;border:1px solid #cfc8ba;background:#fff;font:inherit}
+.cta{width:100%;background:#161513;color:#fff;padding:16px;margin-top:22px;font-size:13px;letter-spacing:.26em;text-transform:uppercase}
+.ghost{width:100%;padding:14px;margin-top:10px;border:1px solid #161513;font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+.close{float:right;font-size:24px;line-height:1}
+.row{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid #e7e2d8}
+.msg{margin-top:16px;line-height:1.55;color:#4c463d}
+.chatbtn{position:fixed;right:18px;bottom:18px;background:#161513;color:#fff;border-radius:999px;padding:14px 20px;z-index:60;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.chatlog{max-height:300px;overflow:auto;margin:16px 0}.bubble{padding:11px 14px;border-radius:16px;margin:8px 0;max-width:85%;line-height:1.5}
+.me{background:#161513;color:#fff;margin-left:auto}.loja{background:#ece7dc}
+@media(min-width:800px){.grid{grid-template-columns:repeat(3,1fr)}.card{min-width:31%}.fgrid{grid-template-columns:repeat(4,1fr)}.sheet{max-width:560px;margin:auto}}
+@media(max-width:560px){nav{gap:12px;font-size:10px;letter-spacing:.14em}.logo{font-size:17px;letter-spacing:.24em;margin-left:0}.icons{margin-left:auto}.icons .hide{display:none}header{gap:14px;padding:18px 16px}}
+</style></head><body>
+<div class="topbar" id="topbar"></div>
+<header><nav><a href="#colecao">Malas</a><a href="#colecao">Calçado</a><a href="#colecao">Acessórios</a></nav>
+<div class="logo" id="logo">KORA</div>
+<div class="icons"><button class="hide" onclick="openModal('contacto')">Contacto</button><button onclick="openCart()">Saco <span class="badge" id="cartCount">0</span></button></div></header>
+
+<section class="hero"><img id="heroImg" alt="Coleção KORA"><div class="cap"><h1 id="heroTitle"></h1><a class="link" href="#colecao" id="heroCta"></a></div></section>
+<section class="banner"><img id="bannerImg" alt="Sandálias KORA"><div class="cap"><a class="link" href="#colecao" onclick="setFilter('calçado')" id="bannerCta"></a></div></section>
+
+<section class="cats" id="cats"></section>
+
+<section class="shop" id="colecao"><h2 id="shopTitle"></h2><p id="shopText"></p>
+<div class="filters" id="filters"></div><div class="grid" id="grid"></div></section>
+
+<section class="cards" id="cards"></section>
+
+<section class="news"><h2 id="newsTitle"></h2><p id="newsText"></p>
+<form onsubmit="subscribe(event)"><input id="newsEmail" type="email" required placeholder="Endereço de email"><button>Subscrever</button></form>
+<p class="msg" id="newsMsg"></p></section>
+
+<footer><div class="fgrid">
+<div><h4>Ajuda</h4><ul><li><button onclick="openModal('contacto')">Contacto</button></li><li><button onclick="info('Perguntas frequentes','Escolha a peça, junte ao saco e pague por M-Pesa ou combine a entrega connosco.')">Perguntas frequentes</button></li><li><button onclick="info('Entregas','Combinamos a entrega consigo depois da encomenda. A taxa aparece no saco antes de confirmar.')">Entregas</button></li><li><button onclick="info('Trocas','Fale connosco pelo chat ou WhatsApp para combinar a troca da sua peça.')">Trocas</button></li><li><button onclick="info('Cuidado do produto','Guarde a sua peça longe do sol direto e limpe com pano macio e seco.')">Cuidado do produto</button></li></ul></div>
+<div><h4>Sobre</h4><ul><li><button onclick="info('A nossa loja','Combine a visita ou a recolha connosco pelo contacto.')">A nossa loja</button></li><li><button onclick="info('A nossa história','Peças desenhadas com calma, materiais escolhidos a dedo e feitas para durar.')">A nossa história</button></li><li><a href="#colecao">Coleção</a></li><li><button onclick="openModal('contacto')">Fale connosco</button></li></ul></div>
+<div><h4>Legal</h4><ul><li><button onclick="info('Termos','Ao encomendar, confirma os dados de contacto e a forma de pagamento escolhida.')">Termos</button></li><li><button onclick="info('Privacidade','Usamos os seus dados apenas para tratar da encomenda e falar consigo.')">Privacidade</button></li></ul></div>
+<div><h4>Seguir</h4><ul><li><button onclick="info('Redes sociais','As ligações das redes são colocadas pela loja no painel.')">Instagram</button></li><li><button onclick="info('Redes sociais','As ligações das redes são colocadas pela loja no painel.')">TikTok</button></li><li><button onclick="info('Redes sociais','As ligações das redes são colocadas pela loja no painel.')">Facebook</button></li></ul></div>
+</div><div class="biglogo" id="bigLogo">KORA</div><div class="copy" id="copy"></div></footer>
+
+<button class="chatbtn" onclick="openModal('chat')">Chat</button>
+
+<div class="modal" id="modal"><div class="sheet"><button class="close" onclick="closeModal()">×</button><div id="sheetBody"></div></div></div>
+
+<script>
+const DEFAULT={
+brand:"KORA",topbar:"Entrega combinada em todas as encomendas",whatsapp:"258840000000",deliveryFee:250,
+heroImg:"assets/hero.jpg",heroTitle:"coleção<br>verão '26",heroCta:"Ver a coleção",
+bannerImg:"assets/sandalias.jpg",bannerCta:"Ver sandálias de verão",
+shopTitle:"a coleção",shopText:"Malas, bolsas e calçado em tons de areia, caramelo e preto. Escolha a sua peça e pague por M-Pesa.",
+newsTitle:"Junte-se ao Clube KORA",newsText:"Receba primeiro as novas coleções e os eventos da loja.",
+categories:[
+ {name:"malas tote",img:"assets/cat-tote.jpg",filter:"malas"},
+ {name:"malas de ombro",img:"assets/cat-ombro.jpg",filter:"malas"},
+ {name:"ícones",img:"assets/cat-icones.jpg",filter:"malas"},
+ {name:"calçado",img:"assets/cat-calcado.jpg",filter:"calçado"}],
+products:[
+ {id:1,name:"Mala tote trançada areia",cat:"malas",price:6850,img:"assets/hero.jpg",desc:"Mala ampla em tom areia com laterais trançadas. Cabe o essencial do dia e mais um pouco."},
+ {id:2,name:"Mala de ombro bordô",cat:"malas",price:5950,img:"assets/cat-tote.jpg",desc:"Mala de ombro em bordô profundo, alça fina e fecho dourado."},
+ {id:3,name:"Mala baguete caramelo",cat:"malas",price:5450,img:"assets/cat-ombro.jpg",desc:"Formato baguete em caramelo, alças longas para usar ao ombro."},
+ {id:4,name:"Bolsa corrente mostarda",cat:"malas",price:4950,img:"assets/cat-icones.jpg",desc:"Bolsa macia em mostarda com corrente prateada."},
+ {id:5,name:"Mala tote mostarda",cat:"malas",price:6250,img:"assets/hero-desktop-a.jpg",desc:"Tote generosa em mostarda, para levar ao ombro todos os dias."},
+ {id:6,name:"Sandália tiras creme",cat:"calçado",price:3450,img:"assets/cat-calcado.jpg",desc:"Sandália rasa de tiras em creme, sola confortável."},
+ {id:7,name:"Sandálias pretas de verão",cat:"calçado",price:3850,img:"assets/sandalias.jpg",desc:"Modelos pretos de tiras para os dias quentes. Confirme o seu número connosco."},
+ {id:8,name:"Necessaire caramelo",cat:"acessórios",price:2450,img:"assets/cartao-fidelidade.jpg",desc:"Necessaire em caramelo para organizar a sua mala."}],
+cards:[
+ {title:"Fidelidade",img:"assets/cartao-fidelidade.jpg",text:"Um programa de fidelidade com ofertas pensadas para si e acesso antecipado às coleções."},
+ {title:"Transparência",img:"assets/cartao-transparencia.jpg",text:"Materiais responsáveis, trabalho cuidadoso e peças feitas para durar."},
+ {title:"A nossa loja",img:"assets/cartao-loja.jpg",text:"Um espaço sereno para ver, tocar e escolher a sua peça com calma."},
+ {title:"Diário",img:"assets/cartao-diario.jpg",text:"Coleções, criatividade e inspiração, contadas pela loja."},
+ {title:"Entregas",img:"assets/cartao-entregas.jpg",text:"Entrega combinada consigo e troca combinada pelo contacto da loja."}]};
+let C;try{C=Object.assign({},DEFAULT,JSON.parse(localStorage.getItem('kora_content')||'{}'))}catch(e){C=DEFAULT}
+if(!localStorage.getItem('kora_content'))localStorage.setItem('kora_content',JSON.stringify(C));
+let cart=JSON.parse(localStorage.getItem('kora_cart')||'[]'),filter='todas';
+const mt=v=>Number(v).toLocaleString('pt-MZ')+' MT';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function render(){
+ topbar.textContent=C.topbar;logo.textContent=C.brand;bigLogo.textContent=C.brand;
+ heroImg.src=C.heroImg;heroTitle.innerHTML=C.heroTitle;heroCta.textContent=C.heroCta;
+ bannerImg.src=C.bannerImg;bannerCta.textContent=C.bannerCta;
+ shopTitle.textContent=C.shopTitle;shopText.textContent=C.shopText;
+ newsTitle.textContent=C.newsTitle;newsText.textContent=C.newsText;
+ copy.textContent='© 2026 '+C.brand;
+ cats.innerHTML=C.categories.map(c=>`<button class="cat" onclick="setFilter('${esc(c.filter)}');document.getElementById('colecao').scrollIntoView({behavior:'smooth'})"><img src="${esc(c.img)}" alt="${esc(c.name)}"><span>${esc(c.name)}</span></button>`).join('');
+ const fs=['todas',...new Set(C.products.map(p=>p.cat))];
+ filters.innerHTML=fs.map(f=>`<button class="${f===filter?'on':''}" onclick="setFilter('${esc(f)}')">${esc(f)}</button>`).join('');
+ grid.innerHTML=C.products.filter(p=>filter==='todas'||p.cat===filter).map(p=>`
+  <article class="prod"><img src="${esc(p.img)}" alt="${esc(p.name)}"><div class="in"><h3>${esc(p.name)}</h3>
+  <div class="pr">${mt(p.price)}</div><button class="buy" onclick="openProduct(${p.id})">Ver e comprar</button></div></article>`).join('');
+ cards.innerHTML=C.cards.map(c=>`<article class="card"><img src="${esc(c.img)}" alt="${esc(c.title)}"><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p></article>`).join('');
+ cartCount.textContent=cart.reduce((a,i)=>a+i.qty,0);
+}
+function setFilter(f){filter=f;render()}
+function openModal(kind){
+ modal.classList.add('open');
+ if(kind==='contacto')sheetBody.innerHTML=`<h3>Contacto</h3><p class="msg">Fale connosco pelo WhatsApp ou deixe a sua mensagem.</p>
+  <a class="cta" style="display:block;text-align:center" target="_blank" href="https://wa.me/${esc(C.whatsapp)}">WhatsApp da loja</a>
+  <label>Nome</label><input id="cName"><label>Telefone</label><input id="cPhone"><label>Mensagem</label><textarea id="cMsg" rows="4"></textarea>
+  <button class="cta" onclick="sendContact()">Enviar mensagem</button><p class="msg" id="cOut"></p>`;
+ if(kind==='chat')renderChat();
+}
+function closeModal(){modal.classList.remove('open')}
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+function info(t,b){modal.classList.add('open');sheetBody.innerHTML=`<h3>${esc(t)}</h3><p class="msg">${esc(b)}</p><button class="cta" onclick="closeModal()">Fechar</button>`}
+function saveOrder(o){const a=JSON.parse(localStorage.getItem('kora_orders')||'[]');a.push(o);localStorage.setItem('kora_orders',JSON.stringify(a));
+ const cs=JSON.parse(localStorage.getItem('kora_customers')||'[]');if(o.nome&&!cs.some(c=>c.telefone===o.telefone)){cs.push({nome:o.nome,telefone:o.telefone});localStorage.setItem('kora_customers',JSON.stringify(cs))}}
+function sendContact(){const o={tipo:'Contacto',nome:cName.value.trim(),telefone:cPhone.value.trim(),mensagem:cMsg.value.trim(),estado:'Novo',data:new Date().toISOString()};
+ if(!o.nome||!o.telefone||!o.mensagem){cOut.textContent='Preencha nome, telefone e mensagem.';return}
+ saveOrder(o);cOut.textContent='Mensagem recebida. Respondemos pelo seu número.'}
+function subscribe(e){e.preventDefault();saveOrder({tipo:'Clube KORA',nome:'',telefone:'',mensagem:newsEmail.value,estado:'Novo',data:new Date().toISOString()});
+ newsMsg.textContent='Bem-vinda ao Clube '+C.brand+'.';e.target.reset()}
+function openProduct(id){const p=C.products.find(x=>x.id===id);modal.classList.add('open');
+ sheetBody.innerHTML=`<img src="${esc(p.img)}" alt="${esc(p.name)}"><h3>${esc(p.name)}</h3><div class="pr">${mt(p.price)}</div>
+ <p class="msg">${esc(p.desc)}</p><label>Quantidade</label><input id="qty" type="number" min="1" value="1">
+ <button class="cta" onclick="addCart(${p.id})">Juntar ao saco</button>
+ <a class="ghost" style="display:block;text-align:center" target="_blank" href="https://wa.me/${esc(C.whatsapp)}?text=${encodeURIComponent('Olá, quero a peça: '+p.name+' ('+mt(p.price)+')')}">Pedir pelo WhatsApp</a>`}
+function addCart(id){const q=Math.max(1,+document.getElementById('qty').value||1);const it=cart.find(i=>i.id===id);
+ if(it)it.qty+=q;else cart.push({id,qty:q});localStorage.setItem('kora_cart',JSON.stringify(cart));render();openCart()}
+function cartTotal(){return cart.reduce((a,i)=>{const p=C.products.find(x=>x.id===i.id);return a+(p?p.price*i.qty:0)},0)}
+function openCart(){modal.classList.add('open');
+ if(!cart.length){sheetBody.innerHTML=`<h3>O seu saco</h3><p class="msg">O saco está vazio.</p><button class="cta" onclick="closeModal()">Ver a coleção</button>`;return}
+ const sub=cartTotal(),fee=+C.deliveryFee||0;
+ sheetBody.innerHTML=`<h3>O seu saco</h3>`+cart.map(i=>{const p=C.products.find(x=>x.id===i.id);return `<div class="row"><span>${esc(p.name)} × ${i.qty}</span><b>${mt(p.price*i.qty)}</b></div>`}).join('')+
+ `<div class="row"><span>Entrega</span><b>${mt(fee)}</b></div><div class="row"><span>Total</span><b>${mt(sub+fee)}</b></div>
+ <label>Nome</label><input id="oName"><label>Telefone M-Pesa</label><input id="oPhone" inputmode="tel" placeholder="84 000 0000">
+ <label>Forma de pagamento</label><select id="oPay"><option>Pagamento no site (M-Pesa)</option><option>Pagamento na entrega</option><option>Reservar e confirmar</option></select>
+ <button class="cta" onclick="checkout()">Confirmar encomenda</button><p class="msg" id="oOut"></p>`}
+async function checkout(){const nome=oName.value.trim(),telefone=oPhone.value.trim(),pay=oPay.value,total=cartTotal()+(+C.deliveryFee||0);
+ if(!nome||!telefone){oOut.textContent='Preencha o nome e o telefone.';return}
+ const items=cart.map(i=>{const p=C.products.find(x=>x.id===i.id);return p.name+' × '+i.qty}).join(', ');
+ saveOrder({tipo:'Encomenda',nome,telefone,mensagem:items+' — '+pay+' — '+mt(total),estado:'Novo',data:new Date().toISOString()});
+ if(pay.startsWith('Pagamento no site')){oOut.textContent='A enviar o pedido de pagamento para o seu telemóvel…';
+  try{const r=await fetch('/api/checkout-stk',{method:'POST',headers:{'Content-Type':'application/json'},
+   body:JSON.stringify({phone:telefone,amount:total,description:'Encomenda '+C.brand})});
+   const j=await r.json().catch(()=>({}));oOut.textContent=j.message||'Confirme o pagamento no seu telemóvel.'}
+  catch(e){oOut.textContent='Pagamento ainda não ligado neste servidor. A encomenda ficou guardada; confirmamos consigo.'}}
+ else oOut.textContent='Encomenda recebida. Confirmamos consigo pelo seu número.';
+ cart=[];localStorage.setItem('kora_cart','[]');render()}
+function renderChat(){const msgs=JSON.parse(localStorage.getItem('kora_chat')||'[]');
+ sheetBody.innerHTML=`<h3>Chat com a loja</h3><div class="chatlog">${msgs.map(m=>`<div class="bubble ${m.de==='cliente'?'me':'loja'}">${esc(m.texto)}</div>`).join('')||'<p class="msg">Olá. Como podemos ajudar?</p>'}</div>
+ <label>O seu nome</label><input id="chatName"><label>Mensagem</label><textarea id="chatText" rows="3"></textarea>
+ <button class="cta" onclick="sendChat()">Enviar</button>`}
+function sendChat(){const texto=chatText.value.trim();if(!texto)return;
+ const msgs=JSON.parse(localStorage.getItem('kora_chat')||'[]');
+ msgs.push({de:'cliente',nome:chatName.value.trim(),texto,data:new Date().toISOString()});
+ localStorage.setItem('kora_chat',JSON.stringify(msgs));renderChat()}
+render();
+</script></body></html>
